@@ -75,4 +75,4 @@
 `{BLUE}{ITALIC}Nodes mined: {GOLD}{UNDERLINE}{nodesMined}`\
 `{BLUE}{ITALIC}Nodes per minute: {GOLD}{UNDERLINE}{nodesPerMinute}`\
 `{BLUE}{ITALIC}Percentage to next Level: {GOLD}{UNDERLINE}{nextLevel}%`\
-`{BLUE}{ITALIC}XP per hour: {GOLD}{UNDERLINE}{xpPerHour}`\
+`{BLUE}{ITALIC}XP per hour: {GOLD}{UNDERLINE}{xpPerHour}`
