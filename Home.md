@@ -1,1 +1,3 @@
-Welcome to the WynnGather wiki!
+# Wynngather Wiki
+
+
