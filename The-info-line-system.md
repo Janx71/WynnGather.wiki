@@ -46,6 +46,7 @@
 * **type**:              Type of resource you are mining (like "Dernic").
 * **time**:              time since start formatted as "hh:mm:ss".
 * **progress**:          progress of gathering current node. Only displayed while gathering node.
+* **durability**         Shows how much durability the tool that you are holding has left. For example 27/160
 
 ## Examples of customised lines
 ![image](https://user-images.githubusercontent.com/85350903/225029186-8e9bd45e-3aec-4da5-ae3a-ee086d63da8c.png)\
